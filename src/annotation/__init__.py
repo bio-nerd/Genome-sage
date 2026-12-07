@@ -8,6 +8,7 @@ this package.
 from .coordinates import gtf_to_interval, interval_to_gtf, map_sequence_interval
 from .download import download_gencode_human
 from .gencode import GTFRecord, iter_gtf_records, parse_gtf, parse_gtf_attributes
+from .index import GTFIntervalIndex
 from .models import (
     AnnotationProvenance,
     GenomicInterval,
@@ -19,6 +20,7 @@ __all__ = [
     "AnnotationProvenance",
     "GenomicInterval",
     "GTFRecord",
+    "GTFIntervalIndex",
     "SequenceLocus",
     "SUPPORTED_ASSEMBLY",
     "download_gencode_human",

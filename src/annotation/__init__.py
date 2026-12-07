@@ -6,6 +6,7 @@ this package.
 """
 
 from .coordinates import gtf_to_interval, interval_to_gtf, map_sequence_interval
+from .download import download_gencode_human
 from .models import (
     AnnotationProvenance,
     GenomicInterval,
@@ -18,6 +19,7 @@ __all__ = [
     "GenomicInterval",
     "SequenceLocus",
     "SUPPORTED_ASSEMBLY",
+    "download_gencode_human",
     "gtf_to_interval",
     "interval_to_gtf",
     "map_sequence_interval",

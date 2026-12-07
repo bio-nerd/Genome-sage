@@ -1,0 +1,10 @@
+# Planned dependencies for Phases 2-7. NOT used or imported by Phase 1; do not install for Phase 1.
+# Versions are provisional and must be re-verified for compatibility when each phase starts.
+-r requirements.txt
+biopython==1.84
+pyranges==0.0.129
+scikit-learn==1.5.2
+torch==2.4.1
+transformers==4.44.2
+fastapi==0.115.0
+uvicorn==0.30.6

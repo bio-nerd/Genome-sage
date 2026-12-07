@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+.venv-verify/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated reports and verification artifacts
+verification/
+reports/
+
+# Operating system
+.DS_Store
+Thumbs.db

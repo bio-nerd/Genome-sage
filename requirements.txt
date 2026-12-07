@@ -1,0 +1,6 @@
+# GENOME-SAGE Phase 1 runtime dependencies (Python 3.11).
+# Phase 1 deliberately installs only what it imports.
+streamlit==1.40.2
+plotly==5.24.1
+pandas==2.2.3
+reportlab==4.2.5

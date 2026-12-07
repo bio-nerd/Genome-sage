@@ -1,0 +1,8 @@
+.venv
+.venv-verify
+__pycache__
+.git
+reports/history.jsonl
+.env
+verification
+*.zip

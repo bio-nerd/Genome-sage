@@ -192,7 +192,7 @@ def _build_transcript(transcript_id, rows, gene_interval, provenance, assembly):
 
     generic_features = [
         _make_feature(record, transcript_id, ordinal, provenance, assembly)
-        for ordinal, record in enumerate(generic_rows, start=1)
+        for ordinal, (record, _) in enumerate(generic_rows, start=1)
     ]
     return Transcript(
         transcript_id=transcript_id, gene_id=_required(tx_record, "gene_id"),

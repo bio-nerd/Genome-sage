@@ -108,7 +108,8 @@ def test_duplicate_gene_and_transcript_identifiers_are_rejected():
 
 
 def test_invalid_coordinates_and_mixed_chromosome_parent_are_rejected():
-    with pytest.raises(AnnotationFormatError, match="invalid genomic interval"):
+    # The streaming GTF parser rejects invalid 1-based coordinates first.
+    with pytest.raises(ValueError, match="coordinates"):
         build(row("gene", 0, 100))
     with pytest.raises(AnnotationFormatError, match="chromosome differs"):
         build(
@@ -119,12 +120,8 @@ def test_invalid_coordinates_and_mixed_chromosome_parent_are_rejected():
 
 
 def test_assembly_mismatch_is_rejected():
-    other = AnnotationProvenance(
-        provider="GENCODE", release="50", assembly="GRCh37",
-        source_url="https://example.org/x", filename="x.gtf",
-    )
     with pytest.raises(AssemblyMismatchError):
-        build_annotation([], other, assembly="GRCh38")
+        build_annotation([], PROVENANCE, assembly="GRCh37")
 
 
 def test_empty_input_produces_empty_models():
